@@ -454,11 +454,13 @@
     }
 
     .project-container {
+         padding-top: 30px;
       max-width: 1000px;
       margin: auto;
     }
 
     .project-header h3{
+       margin-top: 10px;
       color: #f0f0f0;
     }
     .project-header h3 {
@@ -516,4 +518,5 @@
       .pro-body {
         grid-template-columns: 1fr; /* Stack projects vertically on small screens */
       }
+
     }
